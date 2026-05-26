@@ -1,0 +1,20 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ntfy-ios
+  title: ntfy-ios
+  description: iOS App for ntfy
+  annotations:
+    github.com/project-slug: abreparentesis/ntfy-ios
+    backstage.io/source-location: url:https://github.com/abreparentesis/ntfy-ios
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - swift
+  links:
+    - url: https://github.com/abreparentesis/ntfy-ios
+      title: GitHub repo
+spec:
+  type: service
+  lifecycle: production
+  owner: user:default/abreparentesis
+  system: mind-material
